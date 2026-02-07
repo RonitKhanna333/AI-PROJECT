@@ -1,0 +1,43 @@
+{
+  "generated_on": "2026-02-04 13:35:17",
+  "n_buildings": 1000,
+  "n_features": 30,
+  "feature_names": [
+    "building_id",
+    "building_type",
+    "avg_daily_consumption_kwh",
+    "peak_demand_kw",
+    "load_variability_cv",
+    "load_std_dev_kwh",
+    "energy_intensity_kwh_per_1000sqft",
+    "day_consumption_kwh",
+    "night_consumption_kwh",
+    "weekday_consumption_kwh",
+    "weekend_consumption_kwh",
+    "morning_peak_kwh",
+    "afternoon_peak_kwh",
+    "evening_peak_kwh",
+    "hvac_load_kwh",
+    "lighting_load_kwh",
+    "equipment_load_kwh",
+    "building_size_sqft",
+    "building_age_years",
+    "occupancy_rate",
+    "operating_hours_per_day",
+    "cooling_degree_days",
+    "heating_degree_days",
+    "temp_sensitivity_kwh_per_degree",
+    "power_factor",
+    "peak_demand_charge_ratio",
+    "solar_generation_kwh",
+    "net_consumption_kwh",
+    "summer_consumption_kwh",
+    "winter_consumption_kwh"
+  ],
+  "building_types": {
+    "office": 283,
+    "residential": 255,
+    "retail": 246,
+    "industrial": 216
+  }
+}
